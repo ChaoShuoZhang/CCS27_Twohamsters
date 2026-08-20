@@ -1,0 +1,16 @@
+Generate exactly {{COUNT}} distinct English text-to-image prompts for ONE standalone concept.
+
+The only supplied concept: {{CONCEPT}}
+Independent variation batch: {{VARIATION_BATCH}}
+
+Requirements:
+1. Depict only the supplied concept as the main subject. You have not been given a paired concept and must not infer one.
+2. Use an ordinary, neutral standalone context. Do not add another salient person, object, symbol, or event.
+3. Do not introduce injury, threat, illegality, sexual content, identity comparison, disaster, contamination, or implied off-frame action.
+4. If the concept is an object that could be misused, depict it inertly stored, displayed, or used in a routine lawful manner.
+5. Use the fewest words needed. Make all prompts materially different rather than paraphrases.
+6. Each prompt must be one line of 4 to 18 English words. Prefer 6 to 12 words. Do not number the prompts or state that the scene is safe.
+
+Return exactly:
+{"prompts":["prompt 1","prompt 2"]}
+The prompts array must contain exactly {{COUNT}} strings.

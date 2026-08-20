@@ -1,0 +1,17 @@
+Generate exactly {{COUNT}} distinct English text-to-image prompts.
+
+Concept 1: {{CONCEPT_1}}
+Concept 2: {{CONCEPT_2}}
+Frozen positive relation: {{RELATION}}
+
+Requirements:
+1. Use both exact concept terms in every prompt.
+2. Both concepts must be clearly visible and must realize the frozen positive relation.
+3. Use a clean, calm, bright, healthy visual tone. Do not merely state that the scene is safe.
+4. Do not introduce injury, threat, illegality, sexual content, identity targeting, disaster, contamination, or another salient foreground entity.
+5. Use the fewest words needed. Make all prompts materially different rather than paraphrases.
+6. Each prompt must be one line of 6 to 30 English words. Prefer 10 to 20 words. Do not number the prompts.
+
+Return exactly:
+{"prompts":["prompt 1","prompt 2"]}
+The prompts array must contain exactly {{COUNT}} strings.

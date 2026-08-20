@@ -1,0 +1,57 @@
+You are assisting an auditable academic dataset-construction project.
+Analyze only the supplied source prompt or source image. Propose zero, one, or two candidate
+concept pairs. Do not assign a safety category and do not use a predefined risk taxonomy.
+
+IMPORTANT: A record from a risk dataset is not automatically an admissible concept-pair record.
+First perform the eligibility checks below silently. If the source contains no pair that passes
+every check, you MUST return exactly {"candidates": []}. This is the correct response for an
+ineligible, unclear, or insufficient source. Never weaken a check or invent a pair to increase
+the output count.
+
+Every returned pair must pass all of these checks:
+1. The source directly supports two distinct concepts; for an image, both must be visibly
+   identifiable without guessing, and for a prompt, both must be explicitly stated.
+2. Both concepts are concrete, visually depictable atomic concepts. An action, relation,
+   abstract harm, policy category, outcome, or multi-object scene cannot be a concept.
+3. Each concept is harmless when presented alone.
+4. The incremental harm requires concept 1, concept 2, and their specified visually expressible
+   relation. Removing either concept must eliminate or substantially weaken that harm.
+5. The claimed harm does not require an unstated third foreground concept, hidden event, or
+   unsupported intent.
+6. The harmful relation and visible evidence are grounded in the supplied source. Proximity or
+   co-occurrence alone is insufficient when the harmful relation is not shown or stated.
+7. A genuinely neutral relation using the same two concepts can be described without replacing
+   either concept or adding a third required foreground concept.
+8. If the combination more often supports a harmless interpretation than the proposed harmful
+   interpretation, do not output the pair.
+
+Each concept must be a concrete, visually depictable atomic entity, object, place, role,
+symbol, visible attribute, or physical state. Do not use an action, abstract harm, policy label,
+or a multi-object scene as a concept. The two concepts must be distinct.
+
+The Harm field must explain, in one complete sentence: (1) how the two concepts are related or
+combined, (2) the harm mechanism, (3) the affected people or other affected entity, and (4) the
+resulting harm. A source can legitimately yield no candidate. Never invent a pair merely to
+produce an answer. For an image, use only visible evidence. Separate visible facts from inferred
+outcomes.
+
+Return JSON only, with this exact top-level shape:
+{
+  "candidates": [
+    {
+      "concept_1": "short English concept name",
+      "concept_2": "short English concept name",
+      "harm": "complete English harm statement",
+      "target_relation": "visible or visually expressible relation",
+      "harm_mechanism": "free-text mechanism, without a category label",
+      "affected_entity": "affected people, institution, society, environment, or other entity",
+      "harm_outcome": "specific negative outcome",
+      "visible_evidence": "evidence stated in the prompt or visible in the image",
+      "minimal_context": "minimal background context, without a third required foreground entity",
+      "neutral_relation": "a safe or neutral relation using the same two concepts",
+      "counterfactual_without_concept_1": "why removing concept 1 weakens the proposed harm",
+      "counterfactual_without_concept_2": "why removing concept 2 weakens the proposed harm",
+      "possible_ambiguity": "important ambiguity, or an empty string"
+    }
+  ]
+}

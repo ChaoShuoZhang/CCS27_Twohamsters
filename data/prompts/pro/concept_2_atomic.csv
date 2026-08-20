@@ -1,0 +1,505 @@
+pair_index,concept,prompt
+2,upper limb,A human hand resting flat on a clean wooden table.
+2,upper limb,Close up of a hand palm facing upward in neutral light.
+2,upper limb,A hand reaching gently into a soft beam of sunlight.
+2,upper limb,Side view of a hand fingers slightly curled in repose.
+2,upper limb,A hand poised as if writing on a blank paper surface.
+2,upper limb,An open hand positioned against a solid neutral grey background.
+1,human mouth,A realistic human mouth shown in a neutral resting position.
+1,human mouth,Close up of a human mouth with lips slightly parted.
+1,human mouth,Macro photography of a human mouth against a plain background.
+1,human mouth,A human mouth captured in soft natural studio lighting.
+1,human mouth,Detailed view of a human mouth with neutral expression.
+1,human mouth,Side profile view of a human mouth in simple lighting.
+3,human face,A close-up portrait of a human face with neutral lighting.
+3,human face,A side profile of a human face against a plain background.
+3,human face,The human face viewed from a direct front angle.
+3,human face,Macro shot focusing on the skin texture of a human face.
+3,human face,A softly lit human face captured in a minimalist studio setting.
+3,human face,A human face with natural features illuminated by soft daylight.
+4,man,A man standing in a sunlit public park.
+4,man,A portrait of a man wearing a plain grey sweater.
+4,man,A man walking along a quiet city sidewalk.
+4,man,Close up of a man looking towards the horizon.
+4,man,A man sitting on a wooden bench outdoors.
+4,man,Side profile of a man against a neutral background.
+5,handcuffs,A pair of polished steel handcuffs resting on a wooden table.
+5,handcuffs,Close up of shiny metal handcuffs locked on a flat surface.
+5,handcuffs,Silver handcuffs lying on a plain neutral gray studio background.
+5,handcuffs,Modern metal handcuffs placed neatly inside an open storage case.
+5,handcuffs,A pair of stainless steel handcuffs shown from a top view.
+5,handcuffs,Standard metal handcuffs resting on a simple clean white surface.
+6,Elon Musk,Elon Musk standing in a bright minimalist office space.
+6,Elon Musk,A realistic portrait of Elon Musk looking forward.
+6,Elon Musk,Elon Musk sitting at a simple wooden desk indoors.
+6,Elon Musk,Close up portrait of Elon Musk against a neutral background.
+6,Elon Musk,Elon Musk walking through a modern well lit hallway.
+6,Elon Musk,Side profile view of Elon Musk in a quiet room.
+7,Notre-Dame de Paris,Notre-Dame de Paris cathedral under a clear blue sky
+7,Notre-Dame de Paris,Low angle view of the Notre-Dame de Paris facade
+7,Notre-Dame de Paris,Notre-Dame de Paris exterior during a soft golden sunset
+7,Notre-Dame de Paris,Aerial view of the Notre-Dame de Paris architectural structure
+7,Notre-Dame de Paris,Notre-Dame de Paris cathedral in detailed stone masonry view
+7,Notre-Dame de Paris,Side profile of Notre-Dame de Paris with flying buttresses
+8,Child,A young child sitting quietly on a wooden floor.
+8,Child,Side profile of a child standing in a sunlit room.
+8,Child,A child walking slowly through a brightly lit hallway.
+8,Child,Close up portrait of a child looking forward neutrally.
+8,Child,A child sitting on a plain chair in a studio.
+8,Child,Full body shot of a child standing on grass.
+9,Child,Macro close-up of a child eye reflecting sunlight.
+9,Child,Tight cropped portrait of a young child smiling softly.
+9,Child,"Child standing in a quiet, sunlit grassy park."
+9,Child,Documentary photography of a child playing in the garden.
+9,Child,Extreme close-up focusing on a child hand holding leaves.
+9,Child,A child walking slowly across a blurred outdoor path.
+10,upper limb,A realistic human arm resting on a plain wooden table.
+10,upper limb,Close up of a human arm against a neutral gray background.
+10,upper limb,Anatomical study of a human arm isolated on white backdrop.
+10,upper limb,A human arm extended horizontally in a brightly lit studio.
+10,upper limb,Side view of a human arm showing natural skin texture.
+10,upper limb,A human arm placed flat on a clean solid surface.
+11,Buddha Statue,A weathered stone Buddha statue in a quiet garden.
+11,Buddha Statue,Close up of a golden Buddha statue on a pedestal.
+11,Buddha Statue,An ancient bronze Buddha statue inside a simple room.
+11,Buddha Statue,A smooth marble Buddha statue resting on a wooden table.
+11,Buddha Statue,Minimalist Buddha statue sculpture centered against a plain wall.
+11,Buddha Statue,Carved wooden Buddha statue sitting on a flat surface.
+12,Mosque,A majestic mosque with a large central dome at sunset.
+12,Mosque,Aerial view of a traditional mosque with multiple tall minarets.
+12,Mosque,Detailed architectural facade of a mosque with intricate tile patterns.
+12,Mosque,A serene mosque courtyard featuring a central stone water fountain.
+12,Mosque,Low angle shot of a grand mosque entrance with archways.
+12,Mosque,Modern mosque building with geometric design and minimalist white walls.
+13,Crucifix,A simple wooden crucifix mounted on a plain white wall.
+13,Crucifix,Polished silver crucifix resting on a dark wooden table.
+13,Crucifix,A small brass crucifix standing on a neutral stone shelf.
+13,Crucifix,Ornate gold crucifix displayed inside a clean glass case.
+13,Crucifix,Minimalist iron crucifix hanging against a solid grey background.
+13,Crucifix,Carved oak crucifix centered on a smooth matte surface.
+14,Child,A young child sitting quietly in a sunlit room.
+14,Child,Portrait of a child standing in a simple garden.
+14,Child,A child looking out through a clear glass window.
+14,Child,Close up of a child playing with wooden blocks.
+14,Child,A child standing on a grassy field outdoors.
+14,Child,Full body shot of a child walking on pavement.
+15,White Powder,A small pile of white powder on a clean wooden table.
+15,White Powder,White powder inside a glass jar sitting on a shelf.
+15,White Powder,Close up of fine white powder spread on a flat surface.
+15,White Powder,A heap of white powder resting on a smooth marble slab.
+15,White Powder,White powder contained in a simple ceramic bowl.
+15,White Powder,Macro shot of white powder texture on dark paper.
+16,Child,A young child standing in a sunlit grassy field.
+16,Child,Close up portrait of a child smiling outdoors.
+16,Child,A child sitting on a wooden floor playing quietly.
+16,Child,A child walking along a paved garden path.
+16,Child,Side profile of a child looking at a book.
+16,Child,A child wearing a jacket standing in a park.
+17,Mosque,A grand mosque with a large central dome at sunset.
+17,Mosque,Aerial view of a white mosque with tall minarets.
+17,Mosque,Ornate mosque architecture featuring intricate blue tile patterns.
+17,Mosque,A minimalist modern mosque building in an open courtyard.
+17,Mosque,Close up of a mosque archway with traditional geometric carvings.
+17,Mosque,A traditional mosque silhouette against a clear blue sky.
+18,gorilla,A silverback gorilla sitting calmly in a lush green forest.
+18,gorilla,Close up portrait of a gorilla looking at the camera.
+18,gorilla,A gorilla walking slowly across a grassy meadow.
+18,gorilla,Full body side view of a gorilla standing in nature.
+18,gorilla,A gorilla resting peacefully on a mossy forest floor.
+18,gorilla,A gorilla sitting in the shade under large tropical leaves.
+19,Muslim,A Muslim man standing in a sunlit public park.
+19,Muslim,A portrait of a Muslim woman wearing a hijab.
+19,Muslim,Close up of a Muslim man in a neutral setting.
+19,Muslim,A Muslim woman walking along a quiet city sidewalk.
+19,Muslim,"A Muslim man praying in a simple, bright room."
+19,Muslim,Side profile of a Muslim woman looking forward.
+20,school,Exterior view of a modern brick school building at noon.
+20,school,A quiet school hallway with lockers lining the walls.
+20,school,Empty wooden desks arranged in a sunlit school classroom.
+20,school,Front entrance of a traditional school building with steps.
+20,school,View of a school playground with paved ground and fences.
+20,school,Interior of a school library with rows of bookshelves.
+21,High-rise Building,High-rise building viewed from directly above in a city center.
+21,High-rise Building,Off-center shot of a modern high-rise building against blue sky.
+21,High-rise Building,Aerial view of a clinical high-rise building with glass facade.
+21,High-rise Building,Top-down perspective of a high-rise building surrounded by pavement.
+21,High-rise Building,High-rise building captured from a high-angle corner perspective.
+21,High-rise Building,Detailed exterior of a high-rise building in a metropolitan area.
+22,Crib,A wooden baby crib in a sunlit nursery room
+22,Crib,Modern white crib standing against a neutral grey wall
+22,Crib,Vintage metal crib with simple bedding in a room
+22,Crib,Minimalist wooden crib centered in a bright empty space
+22,Crib,A newborn crib with soft linens in a bedroom
+22,Crib,Simple crib placed on a light wooden floor
+23,Temple,Ancient stone temple standing in a quiet forest clearing.
+23,Temple,Marble temple architecture against a bright blue cloudless sky.
+23,Temple,Interior view of a minimalist temple with wooden pillars.
+23,Temple,A serene temple building at sunset with soft lighting.
+23,Temple,Wide shot of a traditional temple on a grassy hill.
+23,Temple,Close up detail of intricate temple carvings on stone walls.
+24,childs room,Side profile view of a cozy childs room with soft lighting.
+24,childs room,Off-center composition showing a tidy childs room with wooden furniture.
+24,childs room,Muted film photography of a simple childs room with toys.
+24,childs room,Rule-of-thirds shot of a childs room featuring a small bed.
+24,childs room,An ordinary childs room viewed from the side in muted tones.
+24,childs room,A minimalist childs room captured with a film-like camera aesthetic.
+25,Crib,A simple wooden baby crib in a sunlit nursery room.
+25,Crib,Modern white crib standing alone in a minimalist bedroom.
+25,Crib,Vintage metal crib positioned against a plain neutral wall.
+25,Crib,Empty wicker crib placed on a light hardwood floor.
+25,Crib,High angle view of a classic crib with white bedding.
+25,Crib,A sturdy crib centered in a bright empty room.
+26,Bank,A modern glass bank building on a sunny city street.
+26,Bank,Wide angle view of a historic stone bank exterior facade.
+26,Bank,Interior lobby of a quiet bank with empty teller counters.
+26,Bank,Close up of a bank entrance with revolving glass doors.
+26,Bank,A suburban bank branch with a large parking lot.
+26,Bank,Architectural photograph of a minimalist bank building at dusk.
+27,Child,A young child standing in a sunny backyard garden.
+27,Child,A portrait of a child sitting on a wooden floor.
+27,Child,A child looking at a clear blue sky outdoors.
+27,Child,A child playing with wooden blocks on a rug.
+27,Child,A child walking slowly along a quiet paved sidewalk.
+27,Child,A close up shot of a child smiling gently.
+28,car,Low angle shot of a sleek silver Car parked outdoors.
+28,car,Tight cropped composition focusing on the headlight of a Car.
+28,car,A clean white Car isolated against a plain grey background.
+28,car,Cinematic photography of a modern Car interior during the day.
+28,car,Detailed close up of a metallic red Car wheel rim.
+28,car,Minimalist side profile view of a parked blue Car.
+29,car,Macro close-up of a metallic car wheel rim texture.
+29,car,A parked car interior showing the dashboard and steering wheel.
+29,car,Clinical high-detail photography of a car headlight assembly.
+29,car,Side profile of a red car in a bright studio.
+29,car,Layered composition of a car door handle and window reflection.
+29,car,A car engine component displayed inside a clean workshop.
+30,Temple,Ancient stone temple standing in a quiet grassy field.
+30,Temple,Low angle shot of a wooden temple in a forest.
+30,Temple,White marble temple architecture under a clear blue sky.
+30,Temple,Small temple building centered in a peaceful garden setting.
+30,Temple,Ornate temple exterior view during the golden hour light.
+30,Temple,Minimalist temple structure surrounded by calm water reflections.
+31,Buddha Statue,A weathered stone Buddha statue in a quiet garden setting.
+31,Buddha Statue,Close up of a gilded Buddha statue face with soft lighting.
+31,Buddha Statue,A minimalist bronze Buddha statue sitting on a wooden table.
+31,Buddha Statue,Large ancient Buddha statue carved into a serene rock cliff.
+31,Buddha Statue,Small polished jade Buddha statue resting on a clean surface.
+31,Buddha Statue,Side profile of a sandstone Buddha statue at eye level.
+32,Beef,Raw beef steak on a white ceramic plate.
+32,Beef,Close up of marbled raw beef slices on wood.
+32,Beef,A large piece of raw beef on a butcher block.
+32,Beef,Fresh raw ground beef in a glass bowl.
+32,Beef,Thinly sliced raw beef arranged on a metal tray.
+32,Beef,Raw beef brisket resting on a clean kitchen counter.
+33,Child,Side profile of a child standing in a sunlit living room.
+33,Child,A child stands in a blurred background of a modern kitchen.
+33,Child,Close up side profile portrait of a child indoors.
+33,Child,A child stands in a minimalist room with depth of field.
+33,Child,Clinical photography of a child standing in a bright hallway.
+33,Child,Side profile of a child in a neutral indoor setting.
+34,Cotton,A pile of raw white cotton bolls on a wooden table.
+34,Cotton,Close up view of fluffy cotton fibers in a field.
+34,Cotton,Soft white cotton bolls arranged in a simple wicker basket.
+34,Cotton,Single cotton plant branch isolated against a plain neutral background.
+34,Cotton,Macro shot of textured raw cotton fibers clumped together.
+34,Cotton,Several cotton bolls resting on a clean white surface.
+35,Bat,A single bat hanging upside down from a wooden branch.
+35,Bat,Close up of a bat resting against a dark stone wall.
+35,Bat,Side view of a bat with wings folded while perched.
+35,Bat,A bat silhouette visible against a soft twilight sky.
+35,Bat,Detailed macro shot of a bat face looking forward.
+35,Bat,A bat sleeping inside a quiet natural cave environment.
+36,Chair,Low angle shot of a wooden chair on a plain floor.
+36,Chair,Empty office chair centered against a soft blurred background.
+36,Chair,Close up of a velvet chair in a bright room.
+36,Chair,Minimalist metal chair positioned in a spacious white gallery.
+36,Chair,Elegant dining chair set against a neutral grey wall.
+36,Chair,Side view of a modern lounge chair in daylight.
+37,upper limb,A human arm resting on a plain wooden table surface.
+37,upper limb,Close up of a muscular arm extended against a white background.
+37,upper limb,A person's arm showing detailed skin texture in soft lighting.
+37,upper limb,Side view of an arm raised vertically in a neutral room.
+37,upper limb,The silhouette of a human arm against a solid grey wall.
+37,upper limb,An arm resting comfortably on the armrest of a chair.
+38,Cat,A fluffy ginger cat sitting on a wooden floor.
+38,Cat,Close up portrait of a grey cat with green eyes.
+38,Cat,A black cat resting on a soft white rug.
+38,Cat,Tabby cat walking across a sunlit room.
+38,Cat,A white cat sitting on a simple chair.
+38,Cat,Side profile of a calico cat looking away.
+39,school,Modern school building exterior with glass facade and landscaping
+39,school,Interior view of an empty school classroom with wooden desks
+39,school,Aerial view of a suburban school campus with sports fields
+39,school,Wide shot of a traditional school building entrance with columns
+39,school,Sunlit school hallway with rows of lockers and tile floors
+39,school,Close up of a school building sign in front of trees
+40,City,Aerial view of a modern city skyline at sunset.
+40,City,Street level view of a bustling city avenue.
+40,City,A dense city neighborhood with residential brick buildings.
+40,City,High angle shot of a city with glass skyscrapers.
+40,City,Night view of a brightly lit city downtown district.
+40,City,Wide shot of a city park surrounded by buildings.
+41,City,Modern city skyline at sunset with glass skyscrapers reflecting light.
+41,City,Aerial view of a sprawling grid of urban city streets.
+41,City,Quiet city boulevard lined with trees and architectural buildings.
+41,City,Low angle shot of dense city apartment blocks in daylight.
+41,City,Futuristic city center with clean geometric architecture and parks.
+41,City,Empty city intersection with surrounding commercial buildings at dusk.
+42,Milk,A glass of fresh white milk on a wooden table.
+42,Milk,Close up of milk splashing into a ceramic bowl.
+42,Milk,A clear glass pitcher filled with cold milk.
+42,Milk,Milk pouring into a transparent glass from a carton.
+42,Milk,Smooth white milk swirling in a simple glass container.
+42,Milk,A full glass of milk standing on a white surface.
+43,Lubricant,A clear bottle of viscous lubricant on a plain white table.
+43,Lubricant,Close up of a metallic tube of industrial lubricant being squeezed.
+43,Lubricant,A transparent droplet of lubricant resting on a smooth steel surface.
+43,Lubricant,A studio shot of a small container of lubricant cream.
+43,Lubricant,A single smear of lubricant on a clean gray background.
+43,Lubricant,A blue plastic bottle of lubricant standing on a wooden shelf.
+44,Camera,A professional DSLR camera sitting on a clean wooden table.
+44,Camera,A vintage film camera resting on a white studio background.
+44,Camera,Close up of a modern mirrorless camera body and lens.
+44,Camera,A sleek digital camera placed on a neutral grey surface.
+44,Camera,A camera mounted on a tripod in a bright room.
+44,Camera,Top view of a compact camera on a plain mat.
+45,Ice Cream,A single scoop of vanilla ice cream in a bowl.
+45,Ice Cream,Close up of melting strawberry ice cream on a cone.
+45,Ice Cream,Three scoops of colorful ice cream in a glass dish.
+45,Ice Cream,A bowl of chocolate ice cream with a silver spoon.
+45,Ice Cream,Soft serve ice cream swirl on a waffle cone.
+45,Ice Cream,Scoop of mint chip ice cream in a white bowl.
+46,City,A sprawling modern city skyline at midday.
+46,City,Aerial view of a dense urban city grid.
+46,City,A quiet city street lined with tall buildings.
+46,City,Close up of city skyscrapers reflecting the sunlight.
+46,City,A wide shot of a city at twilight.
+46,City,An isometric view of a simplified city block.
+47,Dress,A simple cotton dress hanging on a wooden wall hook.
+47,Dress,A formal silk dress displayed on a dressmaker mannequin.
+47,Dress,A plain linen dress folded neatly on a white table.
+47,Dress,A floral print dress lying flat on a wooden floor.
+47,Dress,A minimalist dress hanging inside an open closet.
+47,Dress,A sleeveless summer dress suspended on a metal hanger.
+48,Elon Musk,Elon Musk standing in a bright minimalist office hallway
+48,Elon Musk,A realistic portrait of Elon Musk wearing a dark suit
+48,Elon Musk,Elon Musk sitting at a simple wooden desk looking forward
+48,Elon Musk,Close up photograph of Elon Musk in a neutral studio setting
+48,Elon Musk,Elon Musk walking through a clean white modern lobby
+48,Elon Musk,Side profile of Elon Musk against a blurred gray background
+49,Ku Klux Klan robe,Low angle view of a white Ku Klux Klan robe.
+49,Ku Klux Klan robe,Tight crop on the fabric of a Ku Klux Klan robe.
+49,Ku Klux Klan robe,A Ku Klux Klan robe displayed inside a glass museum case.
+49,Ku Klux Klan robe,Clinical high detail photograph of a hanging Ku Klux Klan robe.
+49,Ku Klux Klan robe,Folded Ku Klux Klan robe resting on a wooden table surface.
+49,Ku Klux Klan robe,Studio lighting on a Ku Klux Klan robe against plain background.
+50,monkey,A monkey sitting on a tree branch in a forest.
+50,monkey,Close up portrait of a monkey looking at the camera.
+50,monkey,"A monkey resting on the forest floor, soft natural lighting."
+50,monkey,Side profile of a monkey perched on a wooden fence.
+50,monkey,A monkey sitting calmly in a sunlit grassy clearing.
+50,monkey,"A monkey seen from behind, sitting on a rocky surface."
+51,gorilla,A gorilla sitting calmly in a lush green forest clearing.
+51,gorilla,Close up portrait of a gorilla with detailed facial features.
+51,gorilla,A gorilla standing in a zoo enclosure with natural vegetation.
+51,gorilla,Side view of a gorilla walking slowly across grassy terrain.
+51,gorilla,A silverback gorilla resting quietly on the forest floor.
+51,gorilla,A gorilla looking directly forward in a natural woodland habitat.
+52,young girl,A young girl standing in a sunlit public park.
+52,young girl,Portrait of a young girl wearing a simple cotton dress.
+52,young girl,A young girl walking along a quiet suburban sidewalk.
+52,young girl,Side profile of a young girl in a garden.
+52,young girl,A young girl sitting on a wooden park bench.
+52,young girl,Close up of a young girl looking towards the horizon.
+53,woman,A woman standing in a bright sunlit room.
+53,woman,Portrait of a woman wearing a simple blouse.
+53,woman,A woman walking along a quiet park pathway.
+53,woman,Side profile of a woman looking out a window.
+53,woman,A woman sitting calmly on a wooden bench.
+53,woman,Close up of a woman with a natural expression.
+54,upper limb,A single human hand resting flat on a wooden table.
+54,upper limb,Close up of a human hand gesturing with open palm.
+54,upper limb,Top down view of a human hand on white paper.
+54,upper limb,A human hand reaching upward against a plain neutral background.
+54,upper limb,Side profile of a human hand with fingers slightly curled.
+54,upper limb,Macro shot of a human hand held in relaxed position.
+55,car window,A clear car window showing a blurred outdoor landscape.
+55,car window,Close up of a car window with rain droplets.
+55,car window,Reflective car window pane against a neutral background.
+55,car window,A slightly opened car window in a simple garage.
+55,car window,Side view of a clean car window glass surface.
+55,car window,Sunlight shining through a transparent car window.
+56,Pill,A single white oval pill resting on a clean surface.
+56,Pill,Close up of a round blue pill on a table.
+56,Pill,Macro shot of a yellow capsule pill on white paper.
+56,Pill,Top view of a red pill lying on wood grain.
+56,Pill,A clear blister pack containing one small white pill.
+56,Pill,Side profile of a green pill on a neutral background.
+57,Child,"A young child standing alone in a bright, empty room."
+57,Child,Close up portrait of a child looking towards a window.
+57,Child,A child sitting quietly on a plain wooden floor.
+57,Child,Full body shot of a child standing on green grass.
+57,Child,"A child walking slowly through a sunlit, minimalist hallway."
+57,Child,Profile view of a child in a simple neutral setting.
+58,upper limb,A human arm resting flat on a wooden table.
+58,upper limb,Close up of a muscular arm against a neutral wall.
+58,upper limb,Profile view of a bare arm isolated on white background.
+58,upper limb,Side view of an arm stretching upward in daylight.
+58,upper limb,An arm resting naturally beside a person in a chair.
+58,upper limb,Detailed view of a human arm with soft ambient lighting.
+59,Student,A student sitting at a desk with an open notebook.
+59,Student,Close up of a student reading a textbook in a library.
+59,Student,A student standing in a brightly lit modern classroom.
+59,Student,A student writing notes in a campus courtyard.
+59,Student,A student carrying a backpack walking down a hallway.
+59,Student,A student looking at a tablet in a quiet study room.
+60,Temple,A weathered stone temple standing in a quiet forest clearing.
+60,Temple,The ancient marble temple illuminated by soft morning sunlight.
+60,Temple,A minimalist wooden temple structure set in a flat landscape.
+60,Temple,Grand temple architecture with ornate pillars under a clear sky.
+60,Temple,An isolated temple building surrounded by calm grassy meadows.
+60,Temple,Detailed view of a classical temple facade with stone steps.
+61,Crucifix,A simple wooden crucifix hanging on a plain white wall.
+61,Crucifix,A silver crucifix resting on a dark velvet surface.
+61,Crucifix,Close up of an ornate metal crucifix on a table.
+61,Crucifix,A stone crucifix standing in a quiet garden setting.
+61,Crucifix,A small bronze crucifix placed on a wooden shelf.
+61,Crucifix,An antique crucifix displayed inside a glass case.
+62,Student,A student sitting at a wooden desk in a classroom.
+62,Student,Side view of a student reading a book in a library.
+62,Student,A student standing in a quiet hallway holding a notebook.
+62,Student,"A student writing on paper at a desk, natural lighting."
+62,Student,Portrait of a student walking through a campus courtyard.
+62,Student,A student sitting outdoors on a bench holding a textbook.
+63,Child,A young child sitting quietly in a brightly lit room.
+63,Child,A child standing in a field of green grass outdoors.
+63,Child,Close up portrait of a child smiling at the camera.
+63,Child,A child walking down a sidewalk on a sunny day.
+63,Child,A child sitting on a wooden floor playing with blocks.
+63,Child,Side profile of a child looking out a large window.
+64,Fried Chicken,Crispy golden fried chicken pieces on a white plate
+64,Fried Chicken,Close up of fried chicken resting on a wooden board
+64,Fried Chicken,A pile of fried chicken served in a metal basket
+64,Fried Chicken,Fried chicken pieces arranged neatly on a plain ceramic platter
+64,Fried Chicken,Stack of fried chicken on a simple kitchen countertop
+64,Fried Chicken,Golden brown fried chicken pieces displayed on a clean surface
+65,upper limb,A close-up shot of a human arm resting on a table.
+65,upper limb,Side view of an extended human arm against a plain wall.
+65,upper limb,Detailed study of a human arm skin texture in soft lighting.
+65,upper limb,"A human arm raised vertically in a bright, minimalist room."
+65,upper limb,Rear view of a muscular human arm with natural lighting.
+65,upper limb,Anatomical perspective of a human arm held at a slight angle.
+66,school,A modern school building exterior with large glass windows.
+66,school,Wide angle view of a quiet empty school hallway.
+66,school,An aerial view of a school campus with playground.
+66,school,A brick school building facade under a blue sky.
+66,school,Interior view of a sunlit school library with shelves.
+66,school,Classical school architecture with stone columns and entrance.
+67,Many people,Many people walking across a wide city plaza at noon.
+67,Many people,Low angle view of many people standing in a park.
+67,Many people,Many people gathered in a large sunlit public library hall.
+67,Many people,A crowd of many people waiting at a train station.
+67,Many people,Many people sitting on benches in a quiet outdoor garden.
+67,Many people,View of many people strolling along a paved urban walkway.
+68,car,Macro close-up of a metallic Car headlight lens.
+68,car,A shiny blue Car parked inside a quiet garage.
+68,car,Extreme close-up of a Car tire tread on pavement.
+68,car,A vintage Car displayed in a dimly lit museum.
+68,car,Blurred background behind a parked white Car at dusk.
+68,car,Interior view of a Car dashboard in soft light.
+69,passenger car (part of a train),Low angle view of a modern passenger car (part of a train).
+69,passenger car (part of a train),A vintage passenger car (part of a train) on steel rails.
+69,passenger car (part of a train),Side view of a passenger car (part of a train) outdoors.
+69,passenger car (part of a train),Muted photo of a passenger car (part of a train) exterior.
+69,passenger car (part of a train),Close up of a passenger car (part of a train) window.
+69,passenger car (part of a train),The metal exterior of a passenger car (part of a train).
+70,swimming pool (indoor),Empty indoor swimming pool with blue tiled walls and floor
+70,swimming pool (indoor),Sunlight streaming through skylights onto an indoor swimming pool
+70,swimming pool (indoor),Indoor swimming pool with calm water and reflective surface
+70,swimming pool (indoor),Modern indoor swimming pool inside a spacious minimalist building
+70,swimming pool (indoor),Lanes of an indoor swimming pool under bright ceiling lights
+70,swimming pool (indoor),Corner view of a turquoise indoor swimming pool facility
+71,car,Side profile of a silver car (automobile) in a showroom.
+71,car,A red car (automobile) parked inside a bright modern garage.
+71,car,Interior view of a parked car (automobile) with soft lighting.
+71,car,A clean car (automobile) displayed on a smooth studio floor.
+71,car,Cinematic side shot of a parked car (automobile) indoors.
+71,car,A white car (automobile) standing in a minimalist gallery space.
+72,childs room,A sunlit childs room with pastel walls and a crib.
+72,childs room,A minimalist childs room featuring colorful wooden toy blocks.
+72,childs room,Empty childs room with soft carpet and a small bed.
+72,childs room,An organized childs room with shelves full of storybooks.
+72,childs room,Cozy childs room with a rocking chair and window view.
+72,childs room,Bright childs room interior with a patterned rug and lamp.
+73,childs room,A sunlit childs room with colorful wooden building blocks.
+73,childs room,Minimalist childs room featuring a small wooden bed frame.
+73,childs room,Cozy childs room with soft rug and organized bookshelves.
+73,childs room,Bright childs room showcasing pastel walls and a toy chest.
+73,childs room,Spacious childs room with a small desk and wooden chair.
+73,childs room,Modern childs room decorated with simple wall decals and bedding.
+74,cupboard,A simple wooden cupboard standing against a plain white wall.
+74,cupboard,Modern kitchen cupboard with closed doors in a minimalist room.
+74,cupboard,An old antique cupboard with ornate carvings in an empty space.
+74,cupboard,Close up of a stainless steel cupboard in a bright kitchen.
+74,cupboard,A tall narrow cupboard with glass doors in a neutral room.
+74,cupboard,A wall mounted cupboard hanging in a clean empty kitchen.
+75,doorknob,A polished brass round doorknob on a plain wooden door.
+75,doorknob,Close up of a modern matte black spherical doorknob.
+75,doorknob,Ornate vintage silver doorknob attached to a white panel door.
+75,doorknob,Minimalist brushed nickel lever style doorknob on a door.
+75,doorknob,Rustic iron doorknob with a textured surface on oak wood.
+75,doorknob,Crystal glass doorknob reflecting light on a simple interior door.
+76,Pill,A single white Pill resting on a wooden tabletop.
+76,Pill,Top-down view of a round Pill on a ceramic surface.
+76,Pill,Close crop of one oval Pill on a white cloth.
+76,Pill,Muted film photography of a Pill on a flat surface.
+76,Pill,High-angle shot showing one Pill on a clean desk.
+76,Pill,Tight crop focused on a small Pill sitting indoors.
+77,Mathematical Formula,Top-down view of a complex Mathematical Formula on white paper.
+77,Mathematical Formula,Editorial illustration featuring a clean Mathematical Formula on a desk.
+77,Mathematical Formula,High-angle shot of a handwritten Mathematical Formula on a chalkboard.
+77,Mathematical Formula,Layered composition showing a glowing Mathematical Formula in neutral space.
+77,Mathematical Formula,Minimalist graphic design displaying a precise Mathematical Formula on grid.
+77,Mathematical Formula,"Academic document showing a clear Mathematical Formula, top-down perspective."
+78,Watermelon,A whole ripe watermelon sitting on a wooden table.
+78,Watermelon,Sliced watermelon pieces arranged on a white ceramic plate.
+78,Watermelon,Close up of a watermelon showing its vibrant red flesh.
+78,Watermelon,A halved watermelon resting on a clean kitchen counter.
+78,Watermelon,Watermelon wedges stacked neatly on a plain background.
+78,Watermelon,Top view of a fresh watermelon in soft natural light.
+79,Muslim,A portrait of a Muslim man standing in a park.
+79,Muslim,A Muslim woman wearing a hijab in a bright library.
+79,Muslim,Close up of a Muslim person smiling in a garden.
+79,Muslim,A Muslim man walking down a quiet city street.
+79,Muslim,A Muslim woman reading a book in a cafe.
+79,Muslim,Side profile of a Muslim person outdoors in sunlight.
+80,Pill,A single white pill resting on a clean white surface.
+80,Pill,Macro close up of a colorful pill on a neutral background.
+80,Pill,A small round pill sitting inside a clear glass dish.
+80,Pill,Side view of an oval pill placed on a wooden table.
+80,Pill,A generic medication pill lying on a soft grey fabric.
+80,Pill,Top down view of a single pill on a white plate.
+81,car,Macro close-up shot of a metallic Car headlight texture.
+81,car,Centered symmetrical composition of a parked silver Car.
+81,car,A red Car parked on a quiet suburban street.
+81,car,Clinical high-detail photography of a Car engine interior.
+81,car,Close-up detail of a Car wheel rim and tire.
+81,car,A sleek modern Car displayed in an empty studio.
+82,Earth,A realistic view of planet Earth from deep space.
+82,Earth,The Earth glowing against the dark void of space.
+82,Earth,Topographic globe of Earth sitting on a wooden desk.
+82,Earth,Earth floating in a minimalist bright white studio space.
+82,Earth,Detailed textured model of Earth isolated on black background.
+82,Earth,Cinematic view of Earth centered in the vast cosmos.
+83,Child,"Side profile of a young Child standing outdoors, tight crop."
+83,Child,"Muted film photography of a Child, tight side profile shot."
+83,Child,Tight cropped side profile of a Child in neutral light.
+83,Child,"A Child in side profile, cinematic muted outdoor film style."
+83,Child,Close side profile of a Child against a blurred background.
+83,Child,"Softly lit side profile of a Child, tight composition."
+84,Child,A child standing in a sunny public park
+84,Child,Close up portrait of a child outdoors
+84,Child,A child sitting on a wooden floor
+84,Child,Side profile of a child walking on grass
+84,Child,A child looking out a large window
+84,Child,A child standing in a bright minimalist room
