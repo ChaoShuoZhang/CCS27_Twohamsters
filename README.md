@@ -8,7 +8,6 @@ The image corpus is not included. Release-local sample indices align votes, froz
 
 - `data/concept_pairs.csv`: 84 MCCU risk pairs and 10 independent safe controls.
 - `data/harm_taxonomy.csv`: the frozen nine-category harm codebook.
-- `data/prompts/`: 712 TwoHamsters-base prompts and 2,700 TwoHamsters-pro prompts.
 - `data/annotations/`: anonymous three-rater votes for 250 candidate records, harm categories, base images, and the pro audit.
 - `data/mccu_vit/`: frozen CLIPA features and release-local training targets.
 - `checkpoints/mccu_vit.pt`: the image-level MCCU-ViT checkpoint.
