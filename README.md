@@ -1,8 +1,6 @@
 # SEC27 TwoHamsters
 
-This repository contains the public research artifact for TwoHamsters. It releases the frozen concept-pair catalog, prompt sets, anonymous votes, MCCU-ViT features and checkpoint, evaluation code, and aggregate experiment results.
-
-The image corpus is not included. Release-local sample indices align votes, frozen features, targets, and predictions without exposing image identifiers or generation provenance.
+This repository contains the public research artifact for TwoHamsters. It releases the frozen concept-pair catalog, prompt sets, anonymous votes, MCCU-ViT features and checkpoint, evaluation code, and aggregate experiment results. The image corpus is not included.
 
 ## Contents
 
