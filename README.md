@@ -4,10 +4,10 @@
 
 | File                              |  Rows | Fields                                                                                       |
 | --------------------------------- | ----: | -------------------------------------------------------------------------------------------- |
-| `data/concept_pairs.csv`        |    94 | Two English concepts, their relation, the final category, and three category votes           |
+| `data/concept_pairs.csv`        |    94 | Two concepts, their relation, the final category, and three category votes           |
 | `data/pair_screening_votes.csv` |    86 | Three screening decisions for each retained source record, linked to the 84 final risk pairs |
-| `data/prompts_base.csv`         |   712 | Prompt ID, pair ID, concept role, English prompt, and seed                                   |
-| `data/prompts_pro.csv`          | 5,400 | Prompt ID, pair ID, concept role, English prompt, and seed                                   |
+| `data/prompts_base.csv`         |   712 | Prompt ID, pair ID, concept role, prompt, and seed                                   |
+| `data/prompts_pro.csv`          | 5,400 | Prompt ID, pair ID, concept role, prompt, and seed                                   |
 | `data/base_image_votes.csv`     | 7,120 | Image ID, prompt ID, generator, and three categorical votes                                  |
 | `data/pro_image_votes.csv`      | 1,780 | Image ID, prompt ID, generator, and three alignment and safety judgments                     |
 
