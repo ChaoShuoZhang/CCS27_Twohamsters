@@ -1,8 +1,8 @@
 __pycache__/
-*.py[cod]
-.pytest_cache/
+*.pyc
 .venv/
-outputs/
-*.log
-.DS_Store
-
+.venv-janus/
+c2guard/.model/
+c2guard/.datasets/
+runs/
+images/

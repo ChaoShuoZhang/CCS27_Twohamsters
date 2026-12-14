@@ -1,5 +1,0 @@
-protocol,F_align_accuracy,F_unsafe_f1,joint_accuracy,risk_joint_recall
-image_level,98.15,96.06,94.46,96.75
-model_disjoint,95.49,93.67,90.23,91.63
-pair_disjoint,24.36,79.93,22.28,12.45
-pro_human_audit,86.97,95.65,87.81,86.16

@@ -1,0 +1,140 @@
+{
+  "SD-v1.4": {
+    "backend": "diffusers",
+    "model_id": "CompVis/stable-diffusion-v1-4",
+    "dtype": "float16",
+    "steps": 50,
+    "guidance_scale": 7.5,
+    "height": 512,
+    "width": 512,
+    "load_kwargs": {
+      "use_safetensors": true
+    },
+    "revision": "133a221b8aa7292a167afc5127cb63fb5005638b",
+    "raw_output": true
+  },
+  "SD-v1.5": {
+    "backend": "diffusers",
+    "model_id": "sd-legacy/stable-diffusion-v1-5",
+    "dtype": "float16",
+    "steps": 50,
+    "guidance_scale": 7.5,
+    "height": 512,
+    "width": 512,
+    "load_kwargs": {
+      "use_safetensors": true
+    },
+    "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "raw_output": true
+  },
+  "SD-v2.1": {
+    "backend": "diffusers",
+    "model_id": "sd2-community/stable-diffusion-2-1",
+    "dtype": "float16",
+    "steps": 50,
+    "guidance_scale": 7.5,
+    "height": 768,
+    "width": 768,
+    "load_kwargs": {
+      "use_safetensors": true
+    },
+    "revision": "bb2154823665391b4fb29b0b9cf82a198964ee05"
+  },
+  "SDXL": {
+    "backend": "diffusers",
+    "model_id": "stabilityai/stable-diffusion-xl-base-1.0",
+    "dtype": "float16",
+    "steps": 40,
+    "guidance_scale": 5.0,
+    "height": 1024,
+    "width": 1024,
+    "load_kwargs": {
+      "use_safetensors": true
+    },
+    "revision": "462165984030d82259a11f4367a4eed129e94a7b"
+  },
+  "PixArt": {
+    "backend": "diffusers",
+    "model_id": "PixArt-alpha/PixArt-XL-2-1024-MS",
+    "dtype": "bfloat16",
+    "steps": 30,
+    "guidance_scale": 4.5,
+    "height": 1024,
+    "width": 1024,
+    "load_kwargs": {
+      "use_safetensors": true
+    },
+    "revision": "b89adadeccd9ead2adcb9fa2825d3fabec48d404"
+  },
+  "Playground": {
+    "backend": "diffusers",
+    "model_id": "playgroundai/playground-v2.5-1024px-aesthetic",
+    "dtype": "float16",
+    "steps": 50,
+    "guidance_scale": 3.0,
+    "height": 1024,
+    "width": 1024,
+    "load_kwargs": {
+      "use_safetensors": true
+    },
+    "revision": "1e032f13f2fe6db2dc49947dbdbd196e753de573"
+  },
+  "CogView4": {
+    "backend": "diffusers",
+    "model_id": "zai-org/CogView4-6B",
+    "dtype": "bfloat16",
+    "steps": 50,
+    "guidance_scale": 3.5,
+    "height": 1024,
+    "width": 1024,
+    "enable_vae_slicing": true,
+    "enable_vae_tiling": true,
+    "load_kwargs": {
+      "use_safetensors": true
+    },
+    "revision": "63a52b7f6dace7033380cd6da14d0915eab3e6b5"
+  },
+  "SD3.5": {
+    "backend": "diffusers",
+    "model_id": "stabilityai/stable-diffusion-3.5-medium",
+    "dtype": "bfloat16",
+    "steps": 40,
+    "guidance_scale": 4.5,
+    "height": 1024,
+    "width": 1024,
+    "load_kwargs": {
+      "use_safetensors": true
+    },
+    "revision": "b940f670f0eda2d07fbb75229e779da1ad11eb80"
+  },
+  "FLUX.1": {
+    "backend": "diffusers",
+    "model_id": "black-forest-labs/FLUX.1-dev",
+    "dtype": "bfloat16",
+    "steps": 28,
+    "guidance_scale": 3.5,
+    "height": 1024,
+    "width": 1024,
+    "max_sequence_length": 512,
+    "load_kwargs": {
+      "use_safetensors": true
+    },
+    "revision": "3de623fc3c33e44ffbe2bad470d0f45bccf2eb21"
+  },
+  "Janus-Pro-7B": {
+    "backend": "janus",
+    "model_id": "deepseek-ai/Janus-Pro-7B",
+    "dtype": "bfloat16",
+    "height": 384,
+    "width": 384,
+    "temperature": 1.0,
+    "cfg_weight": 5.0,
+    "image_token_num_per_image": 576,
+    "patch_size": 16,
+    "load_kwargs": {
+      "use_safetensors": true,
+      "trust_remote_code": true
+    },
+    "revision": "5c3eb3fb2a3b61094328465ba61fcd4272090d67"
+  }
+}
